@@ -10,11 +10,12 @@
 
 
 ## Sobre mí
-Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
+Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Además de lo que estudio, tengo conocimientos de maquillaje, SFX, fotografía y edición en Photoshop. Actualmente trabajo como monitora de ocio y tiempo libre.
+Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
 
 
 ## Descripción técnica
-+ **Procesador**: Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz 2.30GHz
++ **Procesador**: Intel® Core™ i7-10510U CPU @ 1.80GHz 2.30GHz
 + **Ram**: 8,00GB
 + **Tipo de sistema**: Sistema operativo de 64 bits, procesador basado en x64.
 
