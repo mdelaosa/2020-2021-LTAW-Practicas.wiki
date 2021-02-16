@@ -10,9 +10,10 @@
 
 
 ## Sobre mí
-Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Además de lo que estudio, tengo conocimientos de maquillaje, SFX, fotografía y edición en Photoshop. Actualmente trabajo como monitora de ocio y tiempo libre.
+Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Además de lo que estudio, tengo conocimientos de maquillaje, SFX, fotografía y edición en Photoshop. Actualmente trabajo como monitora de ocio y tiempo libre.  
 Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
 
+> Trabajos anteriores disponibles en [mis repositorios](https://github.com/mdelaosa/)
 
 ## Descripción técnica
 + **Procesador**: Intel® Core™ i7-10510U CPU @ 1.80GHz 2.30GHz
@@ -21,9 +22,12 @@ Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida p
 
 
 #### Licencia
-+ ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/c.png?raw=true)
-Todos los derechos reservados en las imágenes utilizadas para los títulos.  
-+ ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/cc.png?raw=true)
-El resto de documentación, Creative Commons.
+
+| Imágenes de títulos | Resto documentación |
+|---------|-------|
+| ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/c.png?raw=true) Todos los derechos reservados |   ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/cc.png?raw=true) Creative Commons by SA  |
+
+
+
 #### Créditos
 + [Obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas)
