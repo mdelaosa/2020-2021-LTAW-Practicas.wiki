@@ -14,7 +14,9 @@ Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedi
 
 
 ## Descripción técnica
-Prácticas realizadas en un sistema operativo de 64bits, procesador basado en x64.
++ **Procesador**: Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz 2.30GHz
++ **Ram**: 8,00GB
++ **Tipo de sistema**: Sistema operativo de 64 bits, procesador basado en x64.
 
 
 #### Licencia
