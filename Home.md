@@ -2,8 +2,8 @@
 
 ## Índice
 + [Sobre mí](#sobre-m%C3%AD)
-+ [Descripción técnica] (#Descripción-técnica)
-+ [Licencia] ()
++ [Descripción técnica](#descripci%C3%B3n-t%C3%A9cnica)
++ [Licencia](#Licencia)
 + [Créditos] ()
 
 
