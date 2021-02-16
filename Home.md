@@ -21,7 +21,7 @@ Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida p
 + **Tipo de sistema**: Sistema operativo de 64 bits, procesador basado en x64.
 
 
-#### Licencia
+### Licencia
 
 | Imágenes de títulos | Resto documentación |
 |---------|-------|
@@ -29,5 +29,5 @@ Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida p
 
 
 
-#### Créditos
+### Créditos
 + [Obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas)
