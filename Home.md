@@ -1,12 +1,12 @@
 ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/titulo-wiki.png?raw=true)
 
 ## Índice
-+ [Práctica 0](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P0) - Pruebas para comprender el uso de Markdown
-+ [Práctica 1](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P1) 
-+ [Práctica 2](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P2) 
-+ [Práctica 3](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P3) 
-+ [Práctica 4](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P4) 
-+ [Práctica 5](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P5) 
++ [Práctica 0](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-0) - Pruebas para comprender el uso de Markdown
++ [Práctica 1]() 
++ [Práctica 2]() 
++ [Práctica 3]() 
++ [Práctica 4]() 
++ [Práctica 5]() 
 
 
 ## Sobre mí
@@ -18,5 +18,7 @@ Prácticas realizadas en un sistema operativo de 64bits, procesador basado en x6
 
 
 #### Licencia
-© Todos los derechos reservados en las imágenes utilizadas para los títulos.  
+![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/c.png?raw=true)
+Todos los derechos reservados en las imágenes utilizadas para los títulos.  
+![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/cc.png?raw=true)
 El resto de documentación, Creative Commons.
