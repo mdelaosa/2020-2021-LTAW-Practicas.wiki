@@ -10,11 +10,11 @@
 
 
 ## Sobre mí
-Estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
+Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
 
 
 ## Descripción técnica
 Prácticas realizadas en un sistema operativo de 64bits, procesador basado en x64.
 
 
-## 
+#### Licencia
