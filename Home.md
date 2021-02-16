@@ -13,4 +13,4 @@
 
 
 ## Sobre mí
-Estudiante de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Este directorio será en el que aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan).
+Estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan).
