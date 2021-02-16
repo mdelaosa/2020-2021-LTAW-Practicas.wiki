@@ -18,3 +18,5 @@ Prácticas realizadas en un sistema operativo de 64bits, procesador basado en x6
 
 
 #### Licencia
+© Todos los derechos reservados en las imágenes utilizadas para los títulos.
+El resto de documentación, Creative Commons.
