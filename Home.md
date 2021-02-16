@@ -25,4 +25,4 @@ Todos los derechos reservados en las imágenes utilizadas para los títulos.
 + ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/cc.png?raw=true)
 El resto de documentación, Creative Commons.
 #### Créditos
-[Obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas)
++ [Obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas)
