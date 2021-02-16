@@ -1,12 +1,10 @@
 ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/titulo-wiki.png?raw=true)
 
 ## Índice
-+ [Práctica 0](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-0) - Pruebas para comprender el uso de Markdown
-+ [Práctica 1]() 
-+ [Práctica 2]() 
-+ [Práctica 3]() 
-+ [Práctica 4]() 
-+ [Práctica 5]() 
++ [Sobre mí] (#Sobre-mí)
++ [Descripción técnica] (#Desceipción-técnica)
++ [Licencia] ()
++ [Créditos] ()
 
 
 ## Sobre mí
