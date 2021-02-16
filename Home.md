@@ -20,9 +20,9 @@ Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedi
 
 
 #### Licencia
-![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/c.png?raw=true)
++ ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/c.png?raw=true)
 Todos los derechos reservados en las imágenes utilizadas para los títulos.  
-![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/cc.png?raw=true)
++ ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/cc.png?raw=true)
 El resto de documentación, Creative Commons.
 #### Créditos
 [Obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas)
