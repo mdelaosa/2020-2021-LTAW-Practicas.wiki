@@ -4,7 +4,7 @@
 + [Sobre mí](#sobre-m%C3%AD)
 + [Descripción técnica](#descripci%C3%B3n-t%C3%A9cnica)
 + [Licencia](#Licencia)
-+ [Créditos] ()
++ [Créditos](#cr%C3%A9ditos)
 
 
 ## Sobre mí
