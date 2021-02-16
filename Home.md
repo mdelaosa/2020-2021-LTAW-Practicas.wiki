@@ -1,8 +1,8 @@
 ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/titulo-wiki.png?raw=true)
 
 ## Índice
-+ [Sobre mí] (#Sobre-mí)
-+ [Descripción técnica] (#Desceipción-técnica)
++ [Sobre mí] (#sobre-mí)
++ [Descripción técnica] (#Descripción-técnica)
 + [Licencia] ()
 + [Créditos] ()
 
