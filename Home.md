@@ -8,9 +8,10 @@
 
 
 ## Sobre mí
-Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Además de lo que estudio, tengo conocimientos de maquillaje, SFX, fotografía y edición en Photoshop. Actualmente trabajo como monitora de ocio y tiempo libre.  
+Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Además de lo que estudio, tengo conocimientos de maquillaje, SFX, fotografía y edición en Photoshop. Actualmente trabajo como monitora de ocio y tiempo libre. Ayudo en un proyecto familiar en el que puedes encontrar [los mejores tés y cafés](https://www.lachaiteca.com/).
+  
 Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
-Ayudo en un proyecto familiar en el que puedes encontrar [los mejores tés y cafés](https://www.lachaiteca.com/).
+
 
 > Trabajos anteriores disponibles en [mis repositorios](https://github.com/mdelaosa/)
 
