@@ -9,6 +9,8 @@
 
 ## Sobre mí
 Soy estudiante de 4º curso de Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC. Además de lo que estudio, tengo conocimientos de maquillaje, SFX, fotografía y edición en Photoshop. Actualmente trabajo como profesora de refuerzo de matemáticas. Además, ayudo en un proyecto familiar en el que puedes encontrar [los mejores tés y cafés](https://www.lachaiteca.com/).
+
+Mi afición favorita es bucear, relajarse en el azul mirando la Posidonia bailando de un lado a otro o buscar Nudibranquios es increíble, ¿lo has probado ya?
   
 Este directorio aparecerán mis prácticas de la asignatura de LTAW, impartida por [Obijuan](https://github.com/Obijuan), basadas en [este repositorio](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas).
 
