@@ -14,7 +14,16 @@ En esta práctica se ha realizado, de una manera sencilla, una tienda que tiene 
 
 Para la realización de la tienda, Vinilo Verás, se ha programado en Javascript, HTML y CSS.
 
+Es necesario descargar los archivos que se encuentran en la carpeta P1, sin ser necesario descargar el resto de carpetas internas, a excepción de la llamada "Imágenes", que si habrá que descargarla. Después, habrá que lanzar el servidor mediante el comando **node tienda.js**, que escucha de manera predefinida en el puerto **9000**, para ver lo que ocurre, será necesario poner en el navegador **http://localhost:9000/**
 
+El proyecto tiene las imágenes de manera online, a excepción de los tres productos a elegir, que se ha decidido meterlos de manera local, para demostrar que cualquiera de las dos maneras serían válidas para su funcionamiento. 
+
+
+
+## Visual
+A continuación se muestra con un gif el funcionamiento de esta primera práctica.
+![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P1/Wiki/gif_funcionamiento.gif?raw=true)
+Si hubiera algún fallo en la carga de la página, solo será necesario hacer f5
 
 ### Licencia
 
