@@ -13,7 +13,7 @@
 ## Descripción
 En esta práctica se ha realizado, de una manera sencilla, un chat que tiene tanto back-end como front-end. En primer lugar, es necesario que visites [este link](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P3) en el que se encuentran todos los archivos para visualizar este proyecto. La carpeta S8 puede ser obviada, ya que lo importante está en la carpeta llamada public y en el archivo que se encuentran directamente en el [link](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/tree/main/P3).
 
-Para la realización del chat, El Chat del Pueblo, lugar en el que se comenta la información ocurrida en Marbella (Vice) se ha programado en Javascript, HTML y CSS.
+Para la realización del chat, *El Chat del Pueblo*, lugar en el que se comenta la información ocurrida en Marbella (Vice) se ha programado en Javascript, HTML y CSS.
 
 Es necesario descargar los archivos que se encuentran en la carpeta P3, sin ser necesario descargar el resto de carpetas internas, a excepción de la llamada "public", que si habrá que descargarla. Después, habrá que lanzar el servidor mediante el comando **node tienda.js**, que escucha de manera predefinida en el puerto **9000**, para ver lo que ocurre, será necesario poner en el navegador **http://localhost:9000/index.html**. En el caso de que se pruebe con **http://localhost:9000/** aparecerá un link que permitirá acceder al chat.
 
