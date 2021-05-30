@@ -2,6 +2,7 @@
 
 ## Índice
 + [Descripción](#Descripci%C3%B3n)
+    + [Mejoras](#Mejoras)
 + [Visual](#Visual)
 + [Licencia](#Licencia)
 + [Créditos](#cr%C3%A9ditos)
@@ -18,7 +19,8 @@ Es necesario descargar los archivos que se encuentran en la carpeta P1, sin ser 
 
 El proyecto tiene las imágenes de manera online, a excepción de los tres productos a elegir, que se ha decidido meterlos de manera local, para demostrar que cualquiera de las dos maneras serían válidas para su funcionamiento. 
 
-
+### Mejoras
+Las mejoras realizadas han sido implementadas en la parte de front-end, se aprecia el icono de la página, así como partes como el scroll, que se aprecia con el navegador de Chrome, aunque en el gif mostrado más adelante no está disponible.
 
 ## Visual
 A continuación se muestra con un gif el funcionamiento de esta primera práctica.
