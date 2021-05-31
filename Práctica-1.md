@@ -44,6 +44,7 @@ Las mejoras realizadas han sido implementadas en la parte de front-end, se aprec
 
 ## Visual
 A continuación se muestra con un gif el funcionamiento de esta primera práctica.
+
 ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P1/Wiki/gif_funcionamiento.gif?raw=true)
 Si hubiera algún fallo en la carga de la página, solo será necesario hacer f5
 
