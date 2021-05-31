@@ -20,6 +20,8 @@ Habrá que lanzar el servidor mediante el comando **npm start**, que escucha de 
 
 El proyecto tiene las imágenes de manera online, el único archivo que toma en local es el audio que suena cuando se envía un mensaje, puesto que está basado en la P3.
 
+***
+
 ### Código
 
 + En primer lugar es necesario indicar que durante esta práctica es necesario tener implementados los siguientes paquetes de npm
@@ -55,9 +57,13 @@ Los archivos que se tienen en la práctica son:
 + **style.css** -> estilo creado para **index.html**
 + **package-lock.json** & **package.json** -> dependencias del programa
 
+***
+
 ### Mejoras
 Al igual que en la P3, la mejora implementada ha sido que cuando se envía un mensaje, ya sea con el botón de enviar o pulsando el botón de intro, sonará un pequeño sonido gracias a la función `audio.play()` que se encuentra en chat-server.js, además se ha conseguido que el chat indique cuándo escribe un usuario solo por primera vez.
 Respecto al front-end se ha implementado una mejora en las barras de scroll, que es apreciable desde el navegador de Chrome, así como el resto de visuales.
+
+*** 
 
 ## Visual
 A continuación se muestra primero la imagen de Electron, después el usuario 1 y por último el usuario 2.
