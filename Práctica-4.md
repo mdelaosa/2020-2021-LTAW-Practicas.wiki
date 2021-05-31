@@ -52,7 +52,7 @@ Los archivos que se tienen en la práctica son:
     + **click.mp3** -> sonido para los mensajes
     + **Imagenes** -> carpeta con las imágenes utilizadas en la práctica
 + **main.js** -> programa principal
-+ **index.html** -> fichero html con el chat Elecrton
++ **index.html** -> fichero html con el chat Electron
 + **index.js** -> fichero js con el chat Electron
 + **style.css** -> estilo creado para **index.html**
 + **package-lock.json** & **package.json** -> dependencias del programa
