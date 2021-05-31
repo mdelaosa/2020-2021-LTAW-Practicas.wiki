@@ -28,7 +28,6 @@ Los archivos que se tienen en la práctica son:
 + **tienda.js** -> programa principal
 + **tienda.html** -> fichero html donde se encuentra la tienda
 + **tienda.css** -> estilo creado para **tienda.html**
-+ **package-lock.json** & **package.json** -> dependencias del programa
 + **harry.html** -> fichero html donde se encuentra el producto 1
 + **shawn.html** -> fichero html donde se encuentra el producto 2
 + **atl.html** -> fichero html donde se encuentra el producto 3
