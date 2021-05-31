@@ -41,7 +41,7 @@ El proyecto tiene las imágenes de manera online, el único archivo que toma en 
  
 + En el navegador hay que poner **http://localhost:9000/chat.html** o en su defecto **http://127.0.0.1:9000/chat.html** que será lanzado en el puerto donde escucha el servidor, que en este caso se trata del **9000**. 
 
-***
+
 
 Los archivos que se tienen en la práctica son:
 + **node_module** -> donde se encuentran los módulos de node mencionados anteriormente
