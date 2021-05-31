@@ -24,7 +24,7 @@ El proyecto tiene las imágenes de manera online, el único archivo que toma en 
 
 ### Código
 
-+ En primer lugar es necesario indicar que durante esta práctica es necesario tener implementados los siguientes paquetes de npm
++ En primer lugar es necesario indicar que durante esta práctica es necesario tener implementados los siguientes paquetes de npm:
     + `npm i websocket`
     + `npm i express`
     + `npm i socket.io`
