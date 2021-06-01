@@ -46,7 +46,7 @@ A continuación se muestra con un gif el funcionamiento de esta primera práctic
 
 ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P1/Wiki/gif_funcionamiento.gif?raw=true)
 
-La demostración de la página principal, vista de manera local sería la siguiente.
+La página principal es:
 
 ![](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/blob/main/P1/Wiki/tienda.PNG?raw=true)
 
