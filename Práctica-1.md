@@ -24,6 +24,8 @@ El proyecto tiene las imágenes de manera online, a excepción de los tres produ
 
 ### Código
 
+En el terminal, una vez es lanzado ```node tienda.js``` y se ha abierto el navegador, se imprime cada uno de los recursos pedidos, así como el tipo de mime que se pide.
+
 Los archivos que se tienen en la práctica son:
 + **tienda.js** -> programa principal
 + **tienda.html** -> fichero html donde se encuentra la tienda
